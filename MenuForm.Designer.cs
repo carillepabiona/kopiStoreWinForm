@@ -202,6 +202,7 @@
             pnlMenu.Name = "pnlMenu";
             pnlMenu.Size = new Size(500, 535);
             pnlMenu.TabIndex = 1;
+            pnlMenu.Paint += pnlMenu_Paint;
             // 
             // btnVanillaLatte
             // 

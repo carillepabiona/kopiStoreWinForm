@@ -151,7 +151,7 @@ namespace kopiStore
             btnCaramelMacchiato.Tag = "Milk Tea|140";
             btnVanillaLatte.Tag = "Hot Chocolate|125";
 
-           
+
         }
 
         private void btnPastries_Click(object sender, EventArgs e)
@@ -172,7 +172,7 @@ namespace kopiStore
             btnCaramelMacchiato.Tag = "Cinnamon Roll|105";
             btnVanillaLatte.Tag = "Cookies|80";
 
-          
+
         }
 
         private void ShowEspressoMenu()
@@ -193,7 +193,7 @@ namespace kopiStore
             btnCaramelMacchiato.Tag = "Caramel Macchiato|160";
             btnVanillaLatte.Tag = "Vanilla Latte|155";
 
-            
+
         }
 
         // =========================
@@ -355,6 +355,11 @@ namespace kopiStore
         private void dgvOrder_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 
+        }
+
+        private void pnlMenu_Paint(object sender, PaintEventArgs e)
+        {
+            //
         }
     }
 }
